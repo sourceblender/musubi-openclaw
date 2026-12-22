@@ -7,9 +7,7 @@
  */
 
 export type PresenceResolutionErrorCode =
-  | "missing-token"
-  | "strict-mode-mismatch"
-  | "invalid-presence";
+  "missing-token" | "strict-mode-mismatch" | "invalid-presence";
 
 export class PresenceResolutionError extends Error {
   readonly code: PresenceResolutionErrorCode;

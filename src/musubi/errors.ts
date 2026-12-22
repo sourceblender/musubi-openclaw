@@ -17,14 +17,7 @@
  */
 
 export type MusubiErrorCode =
-  | "network"
-  | "timeout"
-  | "aborted"
-  | "auth"
-  | "not-found"
-  | "rate-limit"
-  | "client"
-  | "server";
+  "network" | "timeout" | "aborted" | "auth" | "not-found" | "rate-limit" | "client" | "server";
 
 export type MusubiErrorOptions = {
   status?: number;
