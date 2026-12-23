@@ -612,10 +612,7 @@ function captureStatus(
 }
 
 type CaptureDiagnosticOutcome =
-  | CaptureSkipReason
-  | "service_started"
-  | "enqueued"
-  | "enqueue_failed";
+  CaptureSkipReason | "service_started" | "enqueued" | "enqueue_failed";
 
 /**
  * Outcomes an operator needs to see unprompted. Everything else is per-turn
